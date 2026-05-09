@@ -481,7 +481,7 @@
             </button>
             <button id="clear-btn" class="bg-neu-bg text-neu-textDark text-sm font-bold py-4 px-8 rounded-full shadow-neu-flat active:shadow-neu-pressed hover:text-neu-danger transition-all duration-300 ease-in-out flex items-center justify-center gap-2">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                    <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd" />
+                    <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h12a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd" />
                 </svg>
                 Limpar Campos
             </button>
@@ -696,6 +696,61 @@
         // Adiciona event listeners para os campos de nome e CPF
         buyerNameInput.addEventListener('input', updateConfirmationText);
         cpfInput.addEventListener('input', updateConfirmationText);
+
+        // --- SCRIPT DE PREENCHIMENTO AUTOMÁTICO MIPLACE ---
+        function preencherTermoMiplace() {
+            const urlParams = new URLSearchParams(window.location.search);
+            
+            const mapa = {
+                'nome': 'buyer-name',
+                'cpf': 'cpf',
+                'celular': 'phone-number', // Campo exclusivo do Payjoy
+                'nascimento': 'date-of-birth',
+                'loja': 'purchase-location',
+                'data_compra': 'date',
+                'marca': 'brand',
+                'modelo': 'model',
+                'ram_store': 'ram-storage',
+                'imei': 'imei',
+                'cor': 'color',
+                'entrada_valor': 'payment-entry',
+                'entrada_forma': 'payment-method'
+            };
+
+            for (const [param, id] of Object.entries(mapa)) {
+                const valor = urlParams.get(param);
+                const input = document.getElementById(id);
+                
+                if (valor && input) {
+                    let valorTratado = valor;
+                    
+                    // Tratamento especial para Valor e Telefone
+                    if (id === 'payment-entry' || id === 'phone-number') {
+                        valorTratado = valor.replace(/\D/g, '');
+                    }
+
+                    input.value = valorTratado;
+
+                    // Dispara eventos para formatar e atualizar a página
+                    const eventos = ['input', 'change', 'keyup'];
+                    eventos.forEach(ev => {
+                        input.dispatchEvent(new Event(ev, { bubbles: true }));
+                    });
+                }
+            }
+
+            if (typeof updateConfirmationText === 'function') {
+                updateConfirmationText();
+            }
+            
+            if (purchaseLocationSelect) {
+                purchaseLocationSelect.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+        }
+
+        // Tenta preencher ao carregar
+        window.addEventListener('DOMContentLoaded', preencherTermoMiplace);
+        setTimeout(preencherTermoMiplace, 500);
     </script>
 </body>
 </html>
