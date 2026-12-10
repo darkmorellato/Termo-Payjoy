@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Termo de Responsabilidade e Garantia - Smartphone PayJoy</title>
+    <title>Termo de Responsabilidade e Garantia - Plano PayJoy</title>
     <!-- Incluindo o script do Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Configuração do Tailwind para Neumorfismo -->
@@ -187,28 +187,11 @@
                 <img src="Untitled-2g.png" alt="Logo da Empresa" class="w-16 h-16 rounded-full mr-5 mb-3 sm:mb-0 shadow-neu-flat p-1 bg-neu-bg">
                 <div>
                     <h1 class="text-base md:text-xl font-bold text-gray-700 tracking-wide uppercase">Termo de Responsabilidade</h1>
-                    <h2 class="text-xs md:text-sm font-semibold text-gray-500 mt-1">SMARTPHONE ADQUIRIDO PELA PAYJOY</h2>
-                    <p class="font-medium text-gray-500 text-xs mt-2 flex items-center justify-center sm:justify-start gap-1">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-neu-accent" viewBox="0 0 20 20" fill="currentColor">
-                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
-                        </svg>
-                        <strong>SUPORTE PAYJOY:</strong> (21) 98246-0841
-                    </p>
+                    <h2 class="text-xs md:text-sm font-semibold text-gray-500 mt-1">ASSINATURA DE SMARTPHONE PAYJOY</h2>
                 </div>
             </div>
             
             <div class="neu-divider"></div>
-
-            <!-- Seção de informações e condições -->
-            <h3 class="text-sm font-bold mb-4 mt-6 border-l-4 border-neu-accent pl-3 text-gray-700 uppercase tracking-wider">Informações e Condições</h3>
-            <ul class="list-disc pl-5 space-y-2 text-sm text-gray-600 mb-8">
-                <li class="font-medium">Não realizarei formatação ou tentativa de hard reset no aparelho.</li>
-                <li class="font-medium">Não instalarei aplicativos fora da Play Store, ou seja, não utilizarei arquivos APK.</li>
-                <li class="font-medium">Estou ciente de que o não pagamento das parcelas conforme acordado na proposta resultará no bloqueio total do aparelho, limitando todas as suas funcionalidades. O aparelho dependendo da marca pode ter algumas limitações em algumas funções durante a vigência do contrato, como modo desenvolvedor, etc.</li>
-                <li class="font-medium">Não comercializarei o aparelho, pois, até a quitação total do financiamento, ele pertence à financeira, embora esteja em minha posse.</li>
-                <li class="font-medium">A remoção do chip do slot 1, que está cadastrado na venda, causará o bloqueio imediato do dispositivo.</li>
-                <li class="font-medium">Os pagamentos são cobrados a cada 14 dias. Você tem a opção de antecipar duas parcelas de uma só vez pelo aplicativo, quitando o valor correspondente a 28 dias. O contrato tem duração de 4, 6 ou 9 meses, conforme o plano escolhido.</li>
-            </ul>
 
             <!-- Seção de informações do aparelho -->
             <h3 class="text-sm font-bold mb-4 mt-6 border-l-4 border-neu-accent pl-3 text-gray-700 uppercase tracking-wider">Informações do Aparelho</h3>
@@ -237,7 +220,7 @@
                     <input type="text" id="model" name="model" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
                 </div>
                 <div class="flex flex-col sm:col-span-3">
-                    <label for="ram-storage" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">RAM / Storage</label>
+                    <label for="ram-storage" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">RAM / Armazenamento</label>
                     <div class="relative">
                         <select id="ram-storage" name="ram-storage" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required appearance-none">
                             <option value="">Selecione a capacidade</option>
@@ -260,28 +243,32 @@
                         </div>
                     </div>
                 </div>
-                <div class="flex flex-col sm:col-span-3">
-                    <label for="imei" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">IMEI</label>
-                    <input type="text" id="imei" name="imei" maxlength="15" oninput="this.value = this.value.replace(/\D/g, '')" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
-                </div>
-                <div class="flex flex-col sm:col-span-4">
-                    <label for="phone-number" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Número do celular cadastrado</label>
-                    <input type="text" id="phone-number" name="phone-number" maxlength="15" oninput="formatPhone(this)" placeholder="(19) 90000-0000" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
-                </div>
-                <div class="flex flex-col sm:col-span-3">
+                <div class="flex flex-col sm:col-span-2">
                     <label for="color" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Cor</label>
                     <input type="text" id="color" name="color" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
                 </div>
+                <div class="flex flex-col sm:col-span-2">
+                    <label for="imei" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">IMEI 1</label>
+                    <input type="text" id="imei" name="imei" inputmode="numeric" maxlength="15" pattern="[0-9]{15}" oninput="this.value = this.value.replace(/\D/g, '')" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
+                </div>
+                <div class="flex flex-col sm:col-span-3">
+                    <label for="imei-2" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">IMEI 2 (se houver)</label>
+                    <input type="text" id="imei-2" name="imei-2" inputmode="numeric" maxlength="15" pattern="[0-9]{15}" oninput="this.value = this.value.replace(/\D/g, '')" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300">
+                </div>
+                <div class="flex flex-col sm:col-span-3">
+                    <label for="phone-number" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Celular cadastrado</label>
+                    <input type="text" id="phone-number" name="phone-number" maxlength="15" oninput="formatPhone(this)" placeholder="(19) 90000-0000" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
+                </div>
             </div>
 
-            <!-- Seção de informações da venda -->
-            <h3 class="text-sm font-bold mb-4 mt-6 border-l-4 border-neu-accent pl-3 text-gray-700 uppercase tracking-wider">Informações da Venda</h3>
+            <!-- Seção de informações da adesão -->
+            <h3 class="text-sm font-bold mb-4 mt-6 border-l-4 border-neu-accent pl-3 text-gray-700 uppercase tracking-wider">Informações da Adesão</h3>
             <div class="grid grid-cols-1 sm:grid-cols-4 gap-6 text-sm mb-6">
                 <div class="flex flex-col sm:col-span-3">
-                    <label for="purchase-location" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Local da compra</label>
+                    <label for="purchase-location" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Loja de adesão</label>
                     <div class="relative">
                         <select id="purchase-location" name="purchase-location" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required appearance-none">
-                            <option value="">Selecione o local da compra</option>
+                            <option value="">Selecione a loja de adesão</option>
                             <option value="Miplace Honor">Miplace Honor, Rua Dom Pedro II, 857 centro Piracicaba CNPJ 34511185/0001-10</option>
                             <option value="Miplace Realme">Miplace Realme, Rua Benjamin Constant, 1230 centro Piracicaba CNPJ 44739622/0001-01</option>
                             <option value="Miplace XV">Miplace XV, Rua XV de Novembro, 910 centro Piracicaba CNPJ 13787408/0001-05</option>
@@ -295,45 +282,28 @@
                 </div>
                 <div class="flex flex-col sm:col-span-1">
                     <label for="how-heard" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Conheceu a loja por</label>
-                    <input type="text" id="how-heard" name="how-heard" list="how-heard-list" placeholder="Selecione primeiro o local da compra" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
+                    <input type="text" id="how-heard" name="how-heard" list="how-heard-list" placeholder="Selecione primeiro a loja de adesão" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
                     <datalist id="how-heard-list"></datalist>
                 </div>
             </div>
             
             <div class="grid grid-cols-1 sm:grid-cols-4 gap-6 text-sm mb-8">
                 <div class="flex flex-col sm:col-span-2">
-                    <label for="bi-weekly-installments" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Parcelas Bi-Semanais</label>
+                    <label for="billing-interval" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Periodicidade dos pagamentos</label>
                     <div class="relative">
-                        <select id="bi-weekly-installments" name="bi-weekly-installments" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required appearance-none">
-                            <option value="">Selecione a quantidade de parcelas</option>
-                            <option value="8">8 parcelas ( vencimento a cada 14 dias)</option>
-                            <option value="12">12 parcelas ( vencimento a cada 14 dias)</option>
-                            <option value="18">18 parcelas ( vencimento a cada 14 dias)</option>
+                        <select id="billing-interval" name="billing-interval" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required appearance-none">
+                            <option value="">Selecione conforme o contrato</option>
+                            <option value="7">A cada 7 dias</option>
+                            <option value="14">A cada 14 dias</option>
                         </select>
                         <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
                             <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
                         </div>
                     </div>
                 </div>
-                <div class="flex flex-col sm:col-span-1">
-                    <label for="payment-entry" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Valor da entrada</label>
-                    <input type="text" id="payment-entry" name="payment-entry" placeholder="R$ 0,00" oninput="formatCurrency(this)" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
-                </div>
-                <div class="flex flex-col sm:col-span-1">
-                    <label for="payment-method" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Forma de pagamento</label>
-                    <div class="relative">
-                        <select id="payment-method" name="payment-method" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required appearance-none">
-                            <option value="">Selecione</option>
-                            <option value="Dinheiro">Dinheiro</option>
-                            <option value="Pix">Pix</option>
-                            <option value="Débito">Débito</option>
-                            <option value="Crédito">Crédito</option>
-                            <option value="Crédito">Crédito Parcelado</option>
-                        </select>
-                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
-                            <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
-                        </div>
-                    </div>
+                <div class="flex flex-col sm:col-span-2">
+                    <label for="activation-fee" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Taxa de ativação</label>
+                    <input type="text" id="activation-fee" name="activation-fee" inputmode="numeric" placeholder="R$ 0,00" oninput="formatCurrency(this)" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
                 </div>
             </div>
 
@@ -346,9 +316,12 @@
                     <span class="w-3 h-3 rounded-full bg-neu-accent shadow-[0_0_10px_#00d170]"></span>
                     DECLARAÇÃO DE CIÊNCIA
                 </h3>
-                <p class="text-sm text-gray-700 leading-relaxed font-medium relative z-10">
-                    Declaro que tenho ciência de todas as informações acima e estou ciente de que, caso eu realize qualquer operação não permitida, o aparelho poderá ser prejudicado com defeitos de software ou hardware. Nesses casos, a garantia não cobrirá os danos, sendo a responsabilidade inteiramente minha.
-                </p>
+                <ol class="list-decimal pl-5 space-y-2 text-sm text-gray-700 leading-relaxed font-medium relative z-10">
+                    <li>Recebi nesta data o aparelho identificado acima pela marca, modelo, cor, armazenamento e IMEI(s), em perfeito estado físico e de funcionamento, com o aplicativo PayJoy instalado e conferido.</li>
+                    <li>Fui orientado(a) antes da adesão e estou ciente de que o Plano PayJoy é uma assinatura para uso temporário do aparelho, sem financiamento, crediário ou compra parcelada. O aparelho permanece de propriedade da PayJoy e fica sob minha posse temporária, conforme o contrato que aceitei digitalmente na plataforma PayJoy.</li>
+                    <li>Fui informado(a) sobre os pagamentos via Pix ou boleto, na periodicidade indicada acima conforme o contrato, a taxa de ativação, as regras de devolução do aparelho e as consequências da inadimplência. Estou ciente de que a devolução da caução de <strong>R$ 100,00</strong> depende da análise do aparelho pela PayJoy após a devolução, conforme o contrato.</li>
+                    <li>Estou ciente de que devo acionar a PayJoy para solicitar troca, cancelamento da assinatura ou reparo em garantia, pelo telefone <a class="underline" href="tel:30033341">3003-3341</a>, pelo WhatsApp <a class="underline" href="https://wa.me/5521982460841">(21) 98246-0841</a> ou pelo e-mail <a class="underline" href="mailto:suportebrasil@payjoy.com">suportebrasil@payjoy.com</a>. Ficam preservados meus direitos como consumidor e as responsabilidades legais dos fornecedores.</li>
+                </ol>
             </div>
 
             <!-- Seção de assinatura para o termo de responsabilidade -->
@@ -358,7 +331,7 @@
                 <div class="signature-line w-full h-24 mb-6 mt-4"></div>
 
                 <div class="flex flex-col mt-4">
-                    <label for="buyer-name" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Nome do Comprador</label>
+                    <label for="buyer-name" class="text-xs font-semibold text-gray-500 mb-2 ml-1 uppercase tracking-wider">Nome do Cliente</label>
                     <input type="text" id="buyer-name" name="buyer-name" class="w-full px-4 py-3 bg-neu-bg border-none rounded-2xl text-neu-textDark shadow-neu-pressed focus:outline-none focus:ring-1 focus:ring-neu-accent focus:shadow-neu-glow transition-all duration-300 js-required">
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-6">
@@ -396,38 +369,17 @@
             
             <div class="p-8 rounded-[2rem] shadow-neu-pressed bg-neu-bg mb-8">
                 <p class="text-sm text-gray-600 mb-4 leading-relaxed">
-                    A MiPlace concede a presente garantia aos smartphones comercializados, em conformidade com as disposições da Lei nº 8.078/90 do Código de Defesa do Consumidor (CDC), garantindo ao consumidor cobertura contra defeitos de fabricação dentro dos prazos estabelecidos para cada marca.
+                    Aplicam-se ao aparelho os direitos e prazos de garantia previstos no Código de Defesa do Consumidor (Lei nº 8.078/1990), além das condições de garantia previstas no contrato de assinatura.
                 </p>
                 <p class="text-sm text-gray-600 leading-relaxed">
-                    A garantia legal é de <strong class="text-gray-700">90 (noventa) dias</strong> a partir da data da compra, conforme determina o artigo 26, inciso II, do CDC. Para marcas que oferecem garantia adicional com o fabricante, a responsabilidade da MiPlace se limita aos primeiros 90 dias, sendo o período restante de responsabilidade exclusiva de cada fabricante, conforme artigo 18 do CDC.
+                    Para solicitar atendimento sobre defeito no aparelho, utilize os canais da PayJoy indicados na declaração de ciência. A loja de adesão também pode ser contatada pelo canal abaixo para orientações, observadas as responsabilidades previstas na legislação.
                 </p>
             </div>
-
-            <h2 class="text-md font-bold text-gray-700 mb-4 border-l-4 border-neu-accent pl-3 uppercase tracking-wider">Prazos de Garantia por Marca</h2>
-            <ul class="list-disc pl-6 space-y-3 text-sm text-gray-600 mb-8">
-                <li><strong class="text-gray-700">Xiaomi, Redmi e Poco:</strong> <strong class="text-gray-700">90 (noventa) dias</strong> de garantia exclusiva pela MiPlace.</li>
-                <li><strong class="text-gray-700">Infinix e Tecno:</strong> Garantia total de <strong class="text-gray-700">14 (quatorze) meses</strong>. Os primeiros <strong class="text-gray-700">3 meses</strong> são de responsabilidade da MiPlace e os 11 meses restantes de responsabilidade do fabricante.</li>
-                <li><strong class="text-gray-700">Realme, Samsung e Motorola:</strong> Garantia total de <strong class="text-gray-700">1 (um) ano</strong>. Os primeiros <strong class="text-gray-700">3 meses</strong> são de responsabilidade da MiPlace e os 9 meses restantes de responsabilidade do fabricante.</li>
-                <li><strong class="text-gray-700">Honor:</strong> Garantia total de <strong class="text-gray-700">2 (dois) anos</strong>. Os primeiros <strong class="text-gray-700">3 meses</strong> são cobertos pela MiPlace e o período restante (1 ano e 9 meses) é de responsabilidade do fabricante.</li>
-            </ul>
-
-            <h2 class="text-md font-bold text-gray-700 mb-4 mt-8 border-l-4 border-neu-accent pl-3 uppercase tracking-wider">Exclusões da Garantia</h2>
-            <p class="text-sm text-gray-600 mb-8 p-5 rounded-[1.5rem] shadow-neu-flat bg-neu-bg border-l-4 border-neu-danger leading-relaxed">
-                A garantia não cobre avarias decorrentes de <strong class="text-gray-700">mau uso, quedas, contato com líquidos, sobrecarga elétrica, intervenção técnica não autorizada</strong> ou qualquer outro dano acidental.
-            </p>
-
-            <h2 class="text-md font-bold text-gray-700 mb-4 border-l-4 border-neu-accent pl-3 uppercase tracking-wider">Processo de Acionamento</h2>
-            <p class="text-sm text-gray-600 mb-3 leading-relaxed">
-                Para acionar a garantia, o consumidor deverá apresentar o termo de garantia e encaminhar o produto para análise técnica. A MiPlace tem até <strong class="text-gray-700">30 (trinta) dias</strong> para análise e eventual reparo, substituição ou reembolso a partir da data que o consumidor reportar o defeito do aparelho.
-            </p>
-            <p class="text-sm text-gray-600 mt-2 leading-relaxed mb-8">
-                Este termo de garantia não exclui nem restringe os direitos assegurados ao consumidor pela legislação vigente. Para mais informações, o consumidor poderá entrar em contato com a Miplace por meio dos canais de atendimento disponíveis, incluindo e-mail, telefone ou presencialmente em loja.
-            </p>
 
             <!-- Parágrafo de confirmação com campos automáticos -->
             <div class="mt-8 p-6 rounded-[2rem] shadow-neu-pressed bg-neu-bg text-center">
                 <p class="text-sm text-gray-600 leading-relaxed">
-                    Eu, <span id="buyer-name-display" class="font-bold text-neu-accent text-base">____________________</span>, CPF <span id="cpf-display" class="font-bold text-neu-accent text-base">_________________</span>, confirmo que li e compreendi os termos desta garantia e que o aparelho adquirido encontra-se em pleno funcionamento no momento da compra.
+                    Eu, <span id="buyer-name-display" class="font-bold text-neu-accent text-base">____________________</span>, CPF <span id="cpf-display" class="font-bold text-neu-accent text-base">_________________</span>, confirmo que recebi as orientações sobre a garantia do aparelho entregue para uso no Plano PayJoy.
                 </p>
             </div>
 
@@ -454,7 +406,7 @@
                     <div>
                         <h3 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-1">Contato Suporte Loja</h3>
                         <p class="text-sm text-gray-700">
-                            <span id="support-phone" class="font-bold text-base">Selecione o local de compra</span>
+                            <span id="support-phone" class="font-bold text-base">Selecione a loja de adesão</span>
                         </p>
                     </div>
                 </div>
@@ -466,7 +418,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
             </svg>
-            Por favor, preencha todos os campos obrigatórios para poder imprimir.
+            Preencha os campos obrigatórios e confira se cada IMEI informado contém 15 dígitos.
         </div>
 
         <!-- Botões de ação -->
@@ -492,7 +444,6 @@
         </div>
     </div>
 
-    <!-- O SCRIPT PERMANECE TOTALMENTE INALTERADO PARA MANTER A LÓGICA -->
     <script>
         // Função para formatar o telefone dinamicamente
         function formatPhone(phoneInput) {
@@ -552,27 +503,20 @@
 
         // Função para limpar todos os campos
         function clearFields() {
-            const fields = document.querySelectorAll('.js-required');
+            const fields = document.querySelectorAll('.js-required, #imei-2');
             fields.forEach(field => {
                 field.value = '';
                 field.classList.remove('invalid-field');
             });
             document.getElementById('validation-message').classList.add('hidden');
             updateConfirmationText();
-            // Limpa as opções do campo "Conheceu a loja por"
-            const howHeardList = document.getElementById('how-heard-list');
-            if (howHeardList) howHeardList.innerHTML = '';
-            const howHeardInput = document.getElementById('how-heard');
-            if (howHeardInput) {
-                howHeardInput.value = '';
-                howHeardInput.placeholder = 'Selecione primeiro o local da compra';
-            }
+            purchaseLocationSelect.dispatchEvent(new Event('change'));
         }
 
         // Função para validar e imprimir
         function validateAndPrint() {
-            const fields = document.querySelectorAll('.js-required');
-            let allFieldsFilled = true;
+            const fields = document.querySelectorAll('.js-required, #imei-2');
+            let allFieldsValid = true;
 
             // Limpa a formatação de erro anterior
             fields.forEach(field => {
@@ -581,14 +525,14 @@
 
             // Verifica cada campo
             fields.forEach(field => {
-                if (field.value.trim() === '') {
+                if ((field.classList.contains('js-required') && field.value.trim() === '') || field.validity.patternMismatch) {
                     field.classList.add('invalid-field');
-                    allFieldsFilled = false;
+                    allFieldsValid = false;
                 }
             });
 
             const validationMessage = document.getElementById('validation-message');
-            if (allFieldsFilled) {
+            if (allFieldsValid) {
                 validationMessage.classList.add('hidden');
                 window.print();
             } else {
@@ -630,7 +574,7 @@
         const howHeardInput = document.getElementById('how-heard');
         const howHeardList = document.getElementById('how-heard-list');
 
-        // Mapa de telefones por local de compra
+        // Mapa de telefones por loja de adesão
         const phoneMap = {
             "Miplace Honor": "(19) 99497-5131 - Miplace Honor CNPJ 34.511.185/0001-10",
             "Miplace Realme": "(19) 99451-0123 - Miplace Realme CNPJ 44.739.622/0001-01",
@@ -648,24 +592,17 @@
             "Miplace Kassouf": ["Cliente Loja", "Facebook", "Tiktok", "Jack", "Sabrina gerente", "Giovane gerente", "Bianca vendedora", "Fabio vendedor", "Allan vendedor", "Caio Honor", "Pri Almeida", "Pri Negrão", "Instagram"]
         };
         
-        // Event listener para o campo de seleção de local de compra
+        // Event listener para o campo de seleção da loja de adesão
         purchaseLocationSelect.addEventListener('change', () => {
             const selectedValue = purchaseLocationSelect.value;
-            const selectedText = purchaseLocationSelect.options[purchaseLocationSelect.selectedIndex].text;
-            
-            // Atualiza o nome da loja no termo de garantia
-            if (selectedText === "Selecione o local da compra") {
-                miplaceInfo.textContent = 'MiPlace';
-            } else {
-                miplaceInfo.textContent = selectedText;
-            }
+            miplaceInfo.textContent = selectedValue ? purchaseLocationSelect.selectedOptions[0].text : 'MiPlace';
             
             // Atualiza o telefone de contato com base no mapa
             const newPhoneNumber = phoneMap[selectedValue];
             if (newPhoneNumber) {
                 supportPhoneSpan.textContent = newPhoneNumber;
             } else {
-                supportPhoneSpan.textContent = 'Selecione o local de compra';
+                supportPhoneSpan.textContent = 'Selecione a loja de adesão';
             }
 
             // Atualiza as opções do campo "Conheceu a loja por"
@@ -681,7 +618,7 @@
                     howHeardList.appendChild(option);
                 });
             } else {
-                howHeardInput.placeholder = "Selecione primeiro o local da compra";
+                howHeardInput.placeholder = "Selecione primeiro a loja de adesão";
             }
         });
         
@@ -716,9 +653,10 @@
                 'modelo': 'model',
                 'ram_store': 'ram-storage',
                 'imei': 'imei',
+                'imei2': 'imei-2',
                 'cor': 'color',
-                'entrada_valor': 'payment-entry',
-                'entrada_forma': 'payment-method'
+                'taxa_ativacao': 'activation-fee',
+                'periodicidade': 'billing-interval'
             };
 
             for (const [param, id] of Object.entries(mapa)) {
@@ -729,7 +667,7 @@
                     let valorTratado = valor;
                     
                     // Tratamento especial para Valor e Telefone
-                    if (id === 'payment-entry' || id === 'phone-number') {
+                    if (id === 'activation-fee' || id === 'phone-number') {
                         valorTratado = valor.replace(/\D/g, '');
                     }
 
